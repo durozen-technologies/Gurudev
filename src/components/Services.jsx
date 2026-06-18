@@ -16,15 +16,15 @@ export default function Services() {
             <p className="text-on-surface-variant mb-6">Leverage our extensive network of global authorized distributors and independent suppliers to find hard-to-find components.</p>
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 Obsolete Part Sourcing
               </li>
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 Multi-Region Warehousing
               </li>
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 Quality Assurance Audits
               </li>
             </ul>
@@ -39,15 +39,15 @@ export default function Services() {
             <p className="text-on-surface-variant mb-6">Convert your idle inventory into working capital with our liquiditation and asset recovery management services.</p>
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 Consignment Management
               </li>
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 Batch Buybacks
               </li>
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 Global Market Valuation
               </li>
             </ul>
@@ -62,15 +62,15 @@ export default function Services() {
             <p className="text-on-surface-variant mb-6">Modernize your procurement and inventory tracking with our custom-built cloud platforms and data solutions.</p>
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 ERP & API Integration
               </li>
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 Real-time Analytics
               </li>
               <li className="flex items-center gap-2 text-body-md">
-                <span className="material-symbols-outlined text-secondary text-lg" style={{fontVariationSettings: "'FILL' 1"}}>check_circle</span>
+                <span className="material-symbols-outlined text-secondary text-lg" style={{ fontVariationSettings: "'FILL' 1" }}>check_circle</span>
                 Custom Dashboard Dev
               </li>
             </ul>

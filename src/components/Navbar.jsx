@@ -4,10 +4,13 @@ export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 flex justify-between items-center px-gutter py-4 w-full max-w-container-max mx-auto bg-white/70 backdrop-blur-md border-b border-surface-variant/50 shadow-sm">
-      <div className="flex items-center gap-2">
-        <img alt="GURUDEV IMPEX Logo" className="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvLhmyXp94QpXmwtYT7qdFwWcU5gkbTp-tjYPFPyDjel-NBrKPST6fET2bJnyU_PUpvsyKfBQX4-YobF41JfCx5GcZKhLY8qMiXKx2XR3hQmmacfAFFJkYA_CNCPnpk4rHnGxJZvA0YYYBOofR19NLd-8VdJU2a1LnCmvXB2cX8uJpTorrSawk9rllA9MiX6hLwBRIHI6wrWPv0g3kWyx5xZMg9FgueS3yWxjQ25AigY5RYxeor5zdagmHyZhuDlmap5Dcbt85OPo"/>
-        <span className="font-display-lg-mobile text-display-lg-mobile font-bold text-primary">GURUDEV IMPEX</span>
+    <header className="sticky top-0 z-50 relative flex justify-between items-center px-gutter py-2 md:py-2 w-full max-w-container-max mx-auto bg-white border-b border-surface-variant/50 shadow-sm">
+      <div className="flex items-center shrink-0">
+        <img
+          alt="GURUDEV IMPEX Logo"
+          className="w-36 sm:w-40 md:w-40 h-auto object-contain object-left"
+          src="/logo.png"
+        />
       </div>
       
       <nav className="hidden md:flex items-center gap-8">

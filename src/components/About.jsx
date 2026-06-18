@@ -41,7 +41,7 @@ export default function About() {
                 "Redefining Distribution – Concept to Device to Engineering Services"
               </p>
             </div>
-            
+
             <div className="p-8 bg-white rounded-xl shadow-sm border border-outline-variant/30 space-y-6" id="contact">
               <h3 className="font-headline-sm text-headline-sm text-primary">Direct Consultation</h3>
               <div className="flex items-start gap-4">
@@ -73,33 +73,33 @@ export default function About() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="space-y-1">
                   <label className="font-label-sm text-label-sm text-on-surface-variant">Full Name</label>
-                  <input 
+                  <input
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-secondary focus:border-secondary p-3" 
-                    placeholder="John Doe" 
+                    className="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-secondary focus:border-secondary p-3"
+                    placeholder="John Doe"
                     type="text"
                     required
                   />
                 </div>
                 <div className="space-y-1">
                   <label className="font-label-sm text-label-sm text-on-surface-variant">Email Address</label>
-                  <input 
+                  <input
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
-                    className="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-secondary focus:border-secondary p-3" 
-                    placeholder="john@company.com" 
+                    className="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-secondary focus:border-secondary p-3"
+                    placeholder="john@company.com"
                     type="email"
                     required
                   />
                 </div>
               </div>
-              
+
               <div className="space-y-1">
                 <label className="font-label-sm text-label-sm text-on-surface-variant">Subject</label>
-                <select 
+                <select
                   name="subject"
                   value={formData.subject}
                   onChange={handleChange}
@@ -111,20 +111,20 @@ export default function About() {
                   <option>Other Engineering Services</option>
                 </select>
               </div>
-              
+
               <div className="space-y-1">
                 <label className="font-label-sm text-label-sm text-on-surface-variant">Message / BOM Details</label>
-                <textarea 
+                <textarea
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
-                  className="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-secondary focus:border-secondary p-3" 
-                  placeholder="List part numbers or describe your project requirements..." 
+                  className="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-secondary focus:border-secondary p-3"
+                  placeholder="List part numbers or describe your project requirements..."
                   rows="4"
                   required
                 ></textarea>
               </div>
-              
+
               <button className="w-full bg-primary text-white font-bold py-4 rounded-lg hover:bg-secondary transition-all active:scale-95 flex items-center justify-center gap-2" type="submit">
                 Send Message <span className="material-symbols-outlined">send</span>
               </button>
